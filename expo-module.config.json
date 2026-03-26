@@ -1,0 +1,9 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["BookmarkResolverModule"]
+  },
+  "android": {
+    "modules": ["expo.modules.bookmarkresolver.BookmarkResolverModule"]
+  }
+}
